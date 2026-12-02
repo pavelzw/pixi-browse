@@ -55,6 +55,9 @@ mypy = "*"
 ty = "*"
 types-pyyaml = "*"
 vhs = ">=0.12.1"
+# vhs leaves ffmpeg unpinned; without a floor the solver can settle on
+# ffmpeg 5.1 in the py313/py314 envs.
+ffmpeg = ">=9"
 filelock = ">=3.32.5,<4"
 pytest-textual-snapshot = ">=1.1.0"
 [feature.test.tasks]
