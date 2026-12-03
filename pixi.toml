@@ -57,6 +57,8 @@ types-pyyaml = "*"
 vhs = ">=0.12.1"
 filelock = ">=3.32.5,<4"
 pytest-textual-snapshot = ">=1.1.0"
+[feature.test.constraints]
+ffmpeg = ">=9"
 [feature.test.tasks]
 test = "pytest -n auto"
 test-coverage = "pytest --cov=pixi_browse --cov-report=xml --cov-report=term-missing -n auto"
