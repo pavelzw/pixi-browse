@@ -22,7 +22,7 @@ jobs:
           fetch-depth: 0
           ref: ${{ github.event.pull_request.head.sha }}
       - name: Set up pixi
-        uses: prefix-dev/setup-pixi@9936258fee697aff89b3fed6ca1f80a382ef694e # v0.11.3
+        uses: prefix-dev/setup-pixi@d1af373bdf6d2a003fc7eb787cdc422fc85ab0aa # v0.11.4
       - name: Build snapshot report
         run: >-
           pixi run snapshot-report
@@ -39,7 +39,7 @@ jobs:
         if: >-
           github.event.pull_request.head.repo.full_name == github.repository &&
           steps.upload-snapshot-report.outputs.artifact-id != ''
-        uses: marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88 # v3.0.5
+        uses: marocchino/sticky-pull-request-comment@c3e6139e1aa911ef0265c0fbefdcf036f68acdfe # v4.0.2
         with:
           header: snapshot-report
           message: |
